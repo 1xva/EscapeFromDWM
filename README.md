@@ -65,5 +65,5 @@ MIT. See the LICENSE file.
 
 ## Credits
 
-- hecomi for the uWindowCapture library (MIT). github.com/hecomi/uWindowCapture
+- hecomi for the uWindowCapture library (MIT). [github.com/hecomi/uWindowCapture](https://github.com/hecomi/uWindowCapture)
 - BepInEx team.
