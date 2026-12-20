@@ -51,7 +51,7 @@ Targets netstandard2.1. Builds in Visual Studio 2022 or via dotnet CLI.
 dotnet build -c Release
 ```
 
-After build, the `CopyToSPT` target copies `EscapeFromDWM.dll` to plugins and `Native/uWindowCapture.dll` to `EscapeFromTarkov_Data/Plugins/EscapeFromDWM`.
+After build, the `CopyToSPT` target copies `EscapeFromDWM.dll` to plugins and `Native/uWindowCapture.dll` to `EscapeFromTarkov_Data/Plugins/x86_64`.
 
 ## Known Quirks
 
