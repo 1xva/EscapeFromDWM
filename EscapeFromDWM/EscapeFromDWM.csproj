@@ -6,7 +6,7 @@
     <LangVersion>latest</LangVersion>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <!-- Твой путь к папке SPT -->
-    <SPT_PATH>C:\SEPETE</SPT_PATH>
+    <SPT_PATH>!!!CHANGE ME!!!</SPT_PATH>
   </PropertyGroup>
 
   <ItemGroup>
