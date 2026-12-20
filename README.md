@@ -28,7 +28,7 @@ A mod for Single Player Tarkov (SPT) that renders Windows desktop windows into 3
 1. Download a release.
 2. Place `EscapeFromDWM.dll` into `BepInEx/plugins/EscapeFromDWM/`.
 3. Place `uWindowCapture.dll` into `EscapeFromTarkov_Data/Plugins/x86_64/`.
-
+4. Place `EscapeFromDWM.bundle` into `BepInEx/plugins/EscapeFromDWM/` alongside `EscapeFromDWM.dll.`
 Do not load `uWindowCapture.dll` manually via LoadLibrary. The DLL must stay in `EscapeFromTarkov_Data/Plugins/x86_64/`, otherwise Unity will crash on DX11.
 
 ## Controls
